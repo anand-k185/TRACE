@@ -4,10 +4,6 @@
 
 *Camera-only reference line generation for autonomous racing with vision transformers*
 
-**Connor Coladonato · Anand Krishnan · Liam Yates**\
-Autonomous Race Engineering Systems (ARES) VIP · Center for Connected and Automated Transportation (CCAT) · Purdue University\
-Presented at the Purdue Fall Undergraduate Research Expo, November 18, 2026
-
 TRACE predicts the path a small autonomous race car should drive from **one front-camera frame**. A vision transformer turns the image into heatmaps on a top-down grid of the ground ahead, the heatmap peaks become waypoints in meters, and a standard controller follows them. **No map, lidar or precomputed reference line is used while driving.**
 
 | Original look (orange ducts, carpet) | Unseen look (grey ducts, tile floor) |
