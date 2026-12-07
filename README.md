@@ -38,7 +38,7 @@ TRACE predicts the path a small autonomous race car should drive from **one fron
 
 ### Model and data
 
-| | |
+| Item | Value |
 |---|---|
 | Parameters | **24.9 M**: 21.7 M ViT-Small encoder + 3.2 M top-down decoder and heads |
 | Input | One 320×240 camera frame (resized to 224×224) |
